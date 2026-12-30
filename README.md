@@ -10,7 +10,7 @@ bâtiments à leur emplacement et à leur hauteur réels, routes, ponts, rivièr
 1. Télécharger **TerreBruleeLauncher.exe** ([lien direct](../../releases/download/lanceur-v1.2.1/TerreBruleeLauncher.exe)) et le lancer : il installe la derniere version.
 2. Pour jouer à plusieurs : menu Multijoueur, créer un compte, puis héberger ou choisir une partie dans la liste.
 
-Version **1.9.5**.
+Version **1.9.6**.
 
 ## Images
 
