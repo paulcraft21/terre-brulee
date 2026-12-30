@@ -18,11 +18,13 @@ Version **1.7.34** (le jeu l'affiche en interne comme « 10.35 »).
 
 | | |
 |---|---|
-| ![La coopérative céréalière au bord du canal](images/cooperative.png) | ![Hangars agricoles de Mornay, deux toits à panneaux solaires](images/mornay-solaire.png) |
+| ![La coopérative céréalière au bord du canal](images/cooperative.png) | ![Hangars agricoles de Mornay](images/mornay-solaire.png) |
 | ![Mornay et ses hangars](images/mornay-village.png) | ![Le canal, la coopérative et sa tour](images/canal-silo.png) |
 | ![Une rue de Montigny](images/rue.png) | ![La Vingeanne](images/riviere.png) |
+| ![Le château](images/chateau.png) | ![Les champs et le village](images/champ-ble.png) |
+| ![Un combat dans les champs](images/combat.png) | ![Chars et camions](images/vehicules.png) |
 
-![Les blés](images/champ-ble.png)
+![La carte vue du ciel : le village, les routes et la rivière](images/carte.png)
 
 ## Nouveau en 1.7.34
 
