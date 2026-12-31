@@ -10,7 +10,16 @@ bâtiments à leur emplacement et à leur hauteur réels, routes, ponts, rivièr
 1. Télécharger **TerreBruleeLauncher.exe** ([lien direct](../../releases/download/lanceur-v1.2.1/TerreBruleeLauncher.exe)) et le lancer : il installe la derniere version.
 2. Pour jouer à plusieurs : menu Multijoueur, créer un compte, puis héberger ou choisir une partie dans la liste.
 
-Version **1.9.6**.
+Version **1.9.7**.
+
+## Deux téléchargements (version 1.9.7)
+
+- **Windows** : [TerreBrulee-Windows-v1.9.7.zip](../../releases/download/v1.9.7/TerreBrulee-Windows-v1.9.7.zip), ou le lanceur ci-dessus qui l'installe.
+- **Chrome** : [TerreBrulee-Chrome-1.9.7.zip](../../releases/download/v1.9.7/TerreBrulee-Chrome-1.9.7.zip). Dézipper dans un dossier, ouvrir `index.html` avec Google Chrome, puis « Jouer » seul ou choisir une partie dans la liste.
+
+Jouer ensemble : sous Windows, menu Multijoueur, héberger une **partie Chromebook** ; sous Chrome, choisir cette partie dans la liste.
+
+Limite : la version Chrome est **en essai** et n'a pas été testée sur Chromebook.
 
 ## Images
 
