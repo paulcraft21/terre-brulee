@@ -10,12 +10,12 @@ bâtiments à leur emplacement et à leur hauteur réels, routes, ponts, rivièr
 1. Télécharger **TerreBruleeLauncher.exe** ([lien direct](../../releases/download/lanceur-v1.2.1/TerreBruleeLauncher.exe)) et le lancer : il installe la derniere version.
 2. Pour jouer à plusieurs : menu Multijoueur, créer un compte, puis héberger ou choisir une partie dans la liste.
 
-Version **1.9.9**.
+Version **1.10.0**.
 
-## Deux téléchargements (version 1.9.9)
+## Deux téléchargements (version 1.10.0)
 
-- **Windows** : [TerreBrulee-Windows-v1.9.9.zip](../../releases/download/v1.9.9/TerreBrulee-Windows-v1.9.9.zip), ou le lanceur ci-dessus qui l'installe.
-- **Chrome** : [TerreBrulee-Chrome-1.9.9.zip](../../releases/download/v1.9.9/TerreBrulee-Chrome-1.9.9.zip). Dézipper dans un dossier, ouvrir `index.html` avec Google Chrome, puis « Jouer » seul ou choisir une partie dans la liste.
+- **Windows** : [TerreBrulee-Windows-v1.10.0.zip](../../releases/download/v1.10.0/TerreBrulee-Windows-v1.10.0.zip), ou le lanceur ci-dessus qui l'installe.
+- **Chrome** : [TerreBrulee-Chrome-1.10.0.zip](../../releases/download/v1.10.0/TerreBrulee-Chrome-1.10.0.zip). Extraire toute l'archive dans un dossier, ouvrir `launcher.html` avec Google Chrome, puis « Jouer » seul ou choisir une partie dans la liste.
 
 Jouer ensemble : l'ami fait **« Créer une partie »** dans Chrome ; le joueur Windows fait **MULTIJOUEUR > REJOINDRE UN AMI** puis choisit la ligne **« Chromebook »**.
 
@@ -34,6 +34,19 @@ Limite : la version Chrome est **en essai** et n'a pas été testée sur Chromeb
 | ![Un combat dans les champs](images/combat.png) | ![Chars et camions](images/vehicules.png) |
 
 ![La carte vue du ciel : le village, les routes et la rivière](images/carte.png)
+
+## Nouveau en 1.10.0
+
+Plusieurs de ces nouveautés n'ont pas été essayées en jeu.
+
+- Discussion vocale en escouade.
+- Parties en équipes, y compris avec les joueurs Chrome.
+- Chrome : bac à sable sur le relief réel (26 x 26 km) avec construction.
+- Armes : éclairs de tir, fumées et impacts retravaillés ; effets des bombes retravaillés.
+- Véhicules et avions : détails retravaillés d'après photos.
+- Clos de Vougeot : hangar d'exposition et souterrain retravaillés.
+- Fluidité, réglages, menus et affichage en jeu revus.
+- Multijoueur Windows : tout le monde doit être en 1.10.0.
 
 ## Nouveau en 1.7.34
 
