@@ -10,14 +10,14 @@ bâtiments à leur emplacement et à leur hauteur réels, routes, ponts, rivièr
 1. Télécharger **TerreBruleeLauncher.exe** ([lien direct](../../releases/download/lanceur-v1.2.1/TerreBruleeLauncher.exe)) et le lancer : il installe la derniere version.
 2. Pour jouer à plusieurs : menu Multijoueur, créer un compte, puis héberger ou choisir une partie dans la liste.
 
-Version **1.9.8**.
+Version **1.9.9**.
 
-## Deux téléchargements (version 1.9.8)
+## Deux téléchargements (version 1.9.9)
 
-- **Windows** : [TerreBrulee-Windows-v1.9.8.zip](../../releases/download/v1.9.8/TerreBrulee-Windows-v1.9.8.zip), ou le lanceur ci-dessus qui l'installe.
-- **Chrome** : [TerreBrulee-Chrome-1.9.8.zip](../../releases/download/v1.9.8/TerreBrulee-Chrome-1.9.8.zip). Dézipper dans un dossier, ouvrir `index.html` avec Google Chrome, puis « Jouer » seul ou choisir une partie dans la liste.
+- **Windows** : [TerreBrulee-Windows-v1.9.9.zip](../../releases/download/v1.9.9/TerreBrulee-Windows-v1.9.9.zip), ou le lanceur ci-dessus qui l'installe.
+- **Chrome** : [TerreBrulee-Chrome-1.9.9.zip](../../releases/download/v1.9.9/TerreBrulee-Chrome-1.9.9.zip). Dézipper dans un dossier, ouvrir `index.html` avec Google Chrome, puis « Jouer » seul ou choisir une partie dans la liste.
 
-Jouer ensemble : sous Windows, menu Multijoueur, héberger une **partie Chromebook** ; sous Chrome, choisir cette partie dans la liste.
+Jouer ensemble : l'ami fait **« Créer une partie »** dans Chrome ; le joueur Windows fait **MULTIJOUEUR > REJOINDRE UN AMI** puis choisit la ligne **« Chromebook »**.
 
 Limite : la version Chrome est **en essai** et n'a pas été testée sur Chromebook.
 
